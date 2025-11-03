@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Novera Finance — Decentralized Asset Management</title>
+  <meta name="description" content="Novera Finance builds decentralized, transparent, disciplined and human asset-management strategies.">
+  <meta property="og:title" content="Novera Finance — Decentralized Asset Management">
+  <meta property="og:description" content="Transparent. Disciplined. Human.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://novera.finance">
+  <style>
+    :root{
+      --bg:#0b1630;
+      --fg:#e6e6e6;
+      --muted:#aeb6c7;
+      --accent:#7cc4ff;
+      --card:#101c3f;
+      --border:#243156;
+      --white:#ffffff;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      background: radial-gradient(1200px 800px at 85% -10%, #14234a 0%, var(--bg) 40%) fixed;
+      color:var(--fg);
+      line-height:1.5;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px; margin:0 auto; padding:0 20px}
+    .pill{display:inline-block; padding:.35rem .7rem; border:1px solid var(--border); border-radius:999px; font-size:.85rem; color:var(--muted)}
+    header{position:sticky; top:0; backdrop-filter:saturate(1.2) blur(6px); background:rgba(11,22,48,.6); border-bottom:1px solid rgba(36,49,86,.7); z-index:10}
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:12px 0}
+    .brand{display:flex; align-items:center; gap:12px; font-weight:700; letter-spacing:.5px}
+    .brand .logo{width:34px; height:34px; border-radius:50%; background:#0c1938; display:grid; place-items:center; border:1px solid var(--border)}
+    .brand .logo svg{width:22px; height:22px}
+    .nav a.btn{border:1px solid var(--border); padding:.55rem .9rem; border-radius:10px}
+    .nav a.btn:hover{border-color:#35508f}
+    .hero{padding:68px 0 36px}
+    .hero h1{font-size: clamp(2rem, 5vw + .4rem, 3.25rem); line-height:1.1; margin:.2rem 0 .6rem}
+    .hero p.kicker{color:var(--muted); margin:0}
+    .cta{display:flex; gap:10px; margin-top:18px; flex-wrap:wrap}
+    .btn-primary{background:var(--white); color:#0b1227; border:1px solid #e6e6e6; padding:.75rem 1rem; border-radius:12px; font-weight:600}
+    .btn-primary:hover{background:#f4f7ff}
+    .btn-ghost{border:1px solid var(--border); color:var(--fg); padding:.75rem 1rem; border-radius:12px}
+    section{padding:42px 0; border-top:1px solid var(--border)}
+    h2{font-size: clamp(1.35rem, 2.2vw + .5rem, 2rem); margin:0 0 18px}
+    .grid{display:grid; gap:16px}
+    @media(min-width:820px){ .grid-2{grid-template-columns:1.2fr .8fr} .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    .card{background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.00)); border:1px solid var(--border); border-radius:16px; padding:18px}
+    .muted{color:var(--muted)}
+    .list{margin:0; padding-left:1.1rem}
+    .list li{margin:.35rem 0}
+    footer{border-top:1px solid var(--border); padding:28px 0 60px; color:var(--muted)}
+    .badge{display:inline-flex; align-items:center; gap:8px; padding:.35rem .6rem; border:1px solid var(--border); border-radius:999px; font-size:.8rem; color:var(--muted)}
+    .badge svg{opacity:.9}
+    .vault-cards .card h3{margin:.2rem 0 .35rem; font-size:1.05rem}
+    .small{font-size:.92rem}
+    .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#e6e6e6" stroke-width="1.6">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M4 8c3 2 6 5 8 9M8 4c3 1 7 3 11 7M4.5 17.5c2-1.5 5.5-2.5 9-2"></path>
+          </svg>
+        </div>
+        <span>Novera Finance</span>
+        <span class="pill">Decentralized Asset Management</span>
+      </div>
+      <nav>
+        <a class="btn" href="https://x.com/NoveraFinance" target="_blank" rel="noopener">X (Twitter)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container hero">
+      <p class="kicker">Transparent. Human.</p>
+      <h1>We build decentralized, professional DeFi strategies.</h1>
+      <p class="muted small">On-chain asset management made clear, disciplined and accessible.</p>
+      <div class="cta">
+        <a href="mailto:contact@novera.finance" class="btn-primary">Contact us</a>
+        <a href="#vaults" class="btn-ghost">View strategies</a>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container grid grid-2">
+        <div class="card">
+          <h2>What we’re building</h2>
+          <p>Novera Finance is creating <strong>decentralized, transparent</strong> asset-management structures so anyone can invest in sophisticated crypto strategies <strong>without</strong> the technical friction.</p>
+          <ul class="list">
+            <li><strong>Multi-strategy vaults</strong> with clear risk rules.</li>
+            <li><strong>Data-driven execution</strong>: technical + macro context.</li>
+            <li><strong>Public on-chain reporting</strong> for accountability.</li>
+          </ul>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h3>Our stance</h3>
+            <p class="muted">Transparent. Disciplined. Human. We prioritize clarity, education and long-term resilience over hype.</p>
+          </div>
+          <div class="card">
+            <h3>Networks</h3>
+            <p class="muted">Active on <strong>Arbitrum</strong> and <strong>Polygon</strong>. Ethereum mainnet considered for future phases.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="vaults">
+      <div class="container">
+        <h2>Strategies (v0)</h2>
+        <div class="grid grid-3 vault-cards">
+          <div class="card">
+            <h3>Novera Finance Polygon LP</h3>
+            <p class="muted small">USDC/WETH LP with disciplined range management. No leverage.</p>
+            <p class="small mono">Status: <span class="badge">Live</span></p>
+            <p class="small"><a href="https://app.enzyme.finance/vault/0x8380bbc81b6e41ba9a8171050f3da9ee320cc79a?network=polygon" target="_blank" rel="noopener">View on Enzyme</a> · <a href="https://polygonscan.com/address/0x8380bbc81b6e41ba9a8171050f3da9ee320cc79a" target="_blank" rel="noopener">View on Polygonscan</a></p>
+          </div>
+          <div class="card">
+            <h3>Novera Finance Arbitrum LP</h3>
+            <p class="muted small">USDC/WETH LP with fee harvesting and periodic re-ranges.</p>
+            <p class="small mono">Status: <span class="badge">Live</span></p>
+            <p class="small"><a href="https://app.enzyme.finance/vault/0xd6080cb7f7da95098545288d6d010df590063347?network=arbitrum" target="_blank" rel="noopener">View on Enzyme</a> · <a href="https://arbiscan.io/address/0xd6080cb7f7da95098545288d6d010df590063347" target="_blank" rel="noopener">View on Arbiscan</a></p>
+          </div>
+          <div class="card">
+            <h3>BTC-Collateral Strategy (R&D)</h3>
+            <p class="muted small">Using BTC as collateral to source USDC for LP positions — designed for smoother equity curves.</p>
+            <p class="small mono">Status: <span class="badge">In Research</span></p>
+          </div>
+        </div>
+        <p class="muted small" style="margin-top:10px">Note: Public links are now enabled for Enzyme & block explorers.</p>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container grid grid-3">
+        <div class="card">
+          <h3>1) Analyze</h3>
+          <p class="muted">Combine technical signals with macro context (rates, DXY, liquidity) to define ranges and risk.</p>
+        </div>
+        <div class="card">
+          <h3>2) Execute</h3>
+          <p class="muted">Deploy positions with clear targets, health-factor guardrails (when applicable) and fee harvesting rules.</p>
+        </div>
+        <div class="card">
+          <h3>3) Report</h3>
+          <p class="muted">Track everything on-chain. Publish results and decisions with simple language and public dashboards.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container grid grid-2">
+        <div class="card">
+          <h2>Get in touch</h2>
+          <p class="muted small">We’re building steadily. If you’re an early supporter, builder or researcher, let’s connect.</p>
+          <p class="small"><strong>Email:</strong> <a href="mailto:contact@novera.finance">contact@novera.finance</a><br>
+             <strong>X (Twitter):</strong> <a href="https://x.com/NoveraFinance" target="_blank" rel="noopener">@NoveraFinance</a></p>
+        </div>
+        <div class="card">
+          <h2>Compliance note</h2>
+          <p class="muted small">This website is informational only and does not constitute an offer to sell or the solicitation of an offer to buy any securities or financial instruments. Participation may involve risk, including loss of principal. Do your own research.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="grid">
+        <div>© <span id="y"></span> Novera Finance — All rights reserved.</div>
+        <div class="muted">novera.finance</div>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
